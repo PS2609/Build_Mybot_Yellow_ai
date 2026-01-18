@@ -1,6 +1,10 @@
 # Build Mybot
 
 Build Mybot is a minimal, full-stack Chatbot-as-a-Service (CaaS) platform. It allows users to build, manage, and interact with custom AI agents using specialized system prompts and file-based context.
+
+## Demo Video 
+https://drive.google.com/file/d/1GeED2wegtmupTjBUL3v8dQdIwYmbLmIa/view?usp=sharing
+
 ## Features
 
 - **User Authentication**: JWT-based authentication with user registration and login
@@ -25,6 +29,11 @@ Build Mybot is a minimal, full-stack Chatbot-as-a-Service (CaaS) platform. It al
 - **Axios** - HTTP client for API calls
 - **Vite** - Fast development server and build tool
 
+## Project Architecture 
+
+<img width="2102" height="690" alt="image" src="https://github.com/user-attachments/assets/b0aeb0e0-c35d-483b-87a5-2e1b49d885a6" />
+
+
 ## Project Structure
 
 ```
@@ -48,6 +57,8 @@ chatbot-platform/
 │   └── package.json
 └── README.md
 ```
+
+
 
 ## Prerequisites
 
